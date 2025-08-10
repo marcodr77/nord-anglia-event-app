@@ -45,9 +45,9 @@ export default function EventApp() {
   }, [])
 
   const eventStats = [
-    { label: "Participants", value: "40+", icon: Users, color: "from-blue-500 to-blue-600" },
-    { label: "Days", value: "4", icon: Calendar, color: "from-green-500 to-green-600" },
-    { label: "Countries", value: "25+", icon: Globe, color: "from-purple-500 to-purple-600" },
+    { label: "Participants", value: "30+", icon: Users, color: "from-blue-500 to-blue-600" },
+    { label: "Days", value: "3", icon: Calendar, color: "from-green-500 to-green-600" },
+    { label: "Countries", value: "20+", icon: Globe, color: "from-purple-500 to-purple-600" },
     { label: "Activities", value: "15+", icon: Activity, color: "from-orange-500 to-orange-600" },
   ]
 
@@ -456,7 +456,7 @@ export default function EventApp() {
               </div>
               <div className="flex items-center space-x-2">
                 <Users className="h-6 w-6 text-blue-300" />
-                <span>40 Team Members</span>
+                <span>30 Team Members</span>
               </div>
             </div>
           </div>
@@ -576,9 +576,7 @@ export default function EventApp() {
                   <div>
                     <h4 className="text-xl font-semibold mb-4 font-montserrat text-gray-900">A Vision Realized</h4>
                     <p className="text-gray-600 mb-4 leading-relaxed">
-                      Founded in 2009 by Riccardo Donadon, H-FARM began as a bold vision to create Europe's largest
-                      innovation platform. Built on 51 hectares of reclaimed agricultural land in the Veneto
-                      countryside, H-FARM represents a unique blend of education, innovation, and sustainability.
+                      Founded in 2005 by Riccardo Donadon, H-FARM began as a bold vision to create Europe's largest innovation platform. Built on 51 hectares of reclaimed agricultural land in the Veneto countryside, H-FARM represents a unique blend of education, innovation, and sustainability.
                     </p>
                     <p className="text-gray-600 leading-relaxed">
                       The campus serves as a living laboratory where students, startups, and established companies
